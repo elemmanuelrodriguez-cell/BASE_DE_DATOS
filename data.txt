@@ -1,0 +1,5 @@
+user:nombre_drydrinkin
+Password: 97fdf4296c34c0b86c38acc9729a8a3a00fd0d32
+Host: mzf036.h.filess.io
+Port: 61001
+Database name: nombre_drydrinkin
